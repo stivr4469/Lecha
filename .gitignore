@@ -33,11 +33,27 @@ Thumbs.db
 
 # Temp
 temp_gemini/
-test_*.py
 *.txt
 !requirements.txt
 !Task.md
 !Task_status.md
+
+# Одиночные тест-скрипты в корне (не трогать tests/)
+/test_*.py
+/CHINA_STRESS_TEST.py
+/CROSS_PLATFORM_TEST.py
+/DYNAMIC_CHAT_SIM.py
+/FINAL_GROUP_TEST.py
+/MARKETING_STRESS_TEST.py
+/MEGA_SALES_SIM_V4.py
+/OMEGA_MODULE_TEST.py
+/PROD_TEST_V21.py
+/RETEST_FAILED.py
+/SUPER_SYSTEM_TEST_V46.py
+/ULTRA_ORCHESTRA_SIM.py
+/ULTRA_SALES_SIM.py
+/ULTRA_STRESS_TEST_V2.py
+/WIKI_STRESS_TEST.py
 
 # Reports
 AUDIT_*.md
