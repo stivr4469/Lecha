@@ -1,0 +1,63 @@
+# Secrets
+.env
+
+# Databases
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backups (keep only 2 per file)
+*_backup_*.py
+*_backup_*.pyc
+
+# Temp
+temp_gemini/
+test_*.py
+*.txt
+!requirements.txt
+!Task.md
+!Task_status.md
+
+# Reports
+AUDIT_*.md
+*_TEST_REPORT.md
+*_SUMMARY.md
+PROJECT_EXPORT.txt
+
+# Archives & binaries
+*.zip
+*.tar.gz
+*.tar
+
+# Runtime artifacts
+*.pid
+.coverage
+*.html
+
+# Runtime data dirs
+brain/
+data/
+archive/
+backups/
+new

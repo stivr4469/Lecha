@@ -1,0 +1,27 @@
+[run]
+source = src
+omit =
+    src/platforms/*
+    src/main.py
+    src/core/qwen_cli_adapter.py
+    src/core/gemini_cli_adapter.py
+    src/core/llm_client.py
+    src/core/logging_setup.py
+    src/core/metrics.py
+    src/memory/wiki_manager.py
+    src/memory/marketing.py
+    src/intelligence/tools.py
+    src/intelligence/trend_watcher.py
+    src/intelligence/relationship.py
+    src/intelligence/inner_voice.py
+    src/core/prompt_builder.py
+    */__init__.py
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    pass
+    \.\.\.

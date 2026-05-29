@@ -1,0 +1,13 @@
+aiohttp
+aiosqlite
+aiogram
+discord.py
+python-dotenv
+faiss-cpu
+sentence-transformers
+numpy
+psutil
+pydantic-settings>=2.0
+structlog
+sentry-sdk[logging]
+pytest-cov
