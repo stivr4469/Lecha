@@ -35,7 +35,7 @@ class GeminiCLIAdapter:
         self.base_model = "gemini-cli"
         logger.info(f"[GEMINI_CLI] Инициализирован с командой: {gemini_command}")
     
-    async def generate(self, messages: list = None, role = None) -> str:
+    async def generate(self, messages: list = None, role=None, max_tokens: int = None, **kwargs) -> str:
         """
         Асинхронная генерация ответа через Gemini CLI.
         """

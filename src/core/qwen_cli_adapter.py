@@ -31,7 +31,7 @@ class QwenCLIAdapter:
         self.base_model = "qwen-cli"
         logger.info(f"[QWEN_CLI] Инициализирован с командой: {qwen_command}")
     
-    async def generate(self, messages: list = None, role = None) -> str:
+    async def generate(self, messages: list = None, role=None, max_tokens: int = None, **kwargs) -> str:
         """
         Асинхронная генерация ответа через Qwen CLI.
         Формирует полный контекст (System + Conversation).
