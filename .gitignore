@@ -1,6 +1,18 @@
 # Secrets
 .env
 
+# AI-инструменты (локальные, не для репо)
+CLAUDE.md
+QWEN.md
+GEMINI.md
+.qwen/
+.qwenignore
+Task.md
+Task_status.md
+collect_project.py
+parse_export.py
+hooks/
+
 # Databases
 *.db
 *.sqlite3
