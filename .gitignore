@@ -1,6 +1,11 @@
 # Secrets
 .env
 
+# Helika agent-service-v2 (локальный референс, не для репо)
+agent-service-v2*/
+*helika*
+*helik*
+
 # AI-инструменты (локальные, не для репо)
 CLAUDE.md
 QWEN.md
